@@ -39,18 +39,18 @@
   <text x="38" y="126" fill="#8890b5" font-size="11" letter-spacing="0.5">mohamed-adhd / oscuola</text>
 
   <g fill="url(#purple)">
-    <rect x="38" y="140" width="6" height="42" rx="2" opacity="0.35"/>
-    <rect x="48" y="153" width="6" height="29" rx="2" opacity="0.40"/>
-    <rect x="58" y="166" width="6" height="16" rx="2" opacity="0.46"/>
-    <rect x="68" y="166" width="6" height="16" rx="2" opacity="0.51"/>
-    <rect x="78" y="150" width="6" height="32" rx="2" opacity="0.57"/>
-    <rect x="88" y="161" width="6" height="21" rx="2" opacity="0.62"/>
-    <rect x="98" y="170" width="6" height="12" rx="2" opacity="0.68"/>
-    <rect x="108" y="171" width="6" height="11" rx="2" opacity="0.73"/>
-    <rect x="118" y="163" width="6" height="19" rx="2" opacity="0.79"/>
-    <rect x="128" y="172" width="6" height="10" rx="2" opacity="0.84"/>
-    <rect x="138" y="153" width="6" height="29" rx="2" opacity="0.90"/>
-    <rect x="148" y="171" width="6" height="11" rx="2" opacity="0.95"/>
+    <rect x="38" y="145" width="6" height="37" rx="2" opacity="0.35"/>
+    <rect x="48" y="162" width="6" height="20" rx="2" opacity="0.40"/>
+    <rect x="58" y="162" width="6" height="20" rx="2" opacity="0.46"/>
+    <rect x="68" y="140" width="6" height="42" rx="2" opacity="0.51"/>
+    <rect x="78" y="156" width="6" height="26" rx="2" opacity="0.57"/>
+    <rect x="88" y="168" width="6" height="14" rx="2" opacity="0.62"/>
+    <rect x="98" y="169" width="6" height="13" rx="2" opacity="0.68"/>
+    <rect x="108" y="158" width="6" height="24" rx="2" opacity="0.73"/>
+    <rect x="118" y="171" width="6" height="11" rx="2" opacity="0.79"/>
+    <rect x="128" y="145" width="6" height="37" rx="2" opacity="0.84"/>
+    <rect x="138" y="169" width="6" height="13" rx="2" opacity="0.90"/>
+    <rect x="148" y="176" width="6" height="6" rx="2" opacity="0.95"/>
   </g>
 
   <text x="282" y="166" fill="#ffffff" font-size="34" font-weight="800" text-anchor="end">537</text>

@@ -5,7 +5,7 @@
   <a href="https://www.githubstats.tech"><img align="middle" width="400" alt="mohamed-adhd's GitHub Stats" src="https://www.githubstats.tech/api/card?username=mohamed-adhd&theme=cyber-lime&size=small&show_name=1&show_grade=1&show_stars=1&show_commits=1&show_prs=1&show_issues=0&show_contributed=0&show_year=1&show_top_repo=1&show_profile=0&show_top_percent=1&contrib_stars=1" /></a>
 </p>
 
-<p align="center">c#/c adhd programmer</p>
+<p align="center">c#/c++ adhd programmer</p>
 
 <div align="center">
 
